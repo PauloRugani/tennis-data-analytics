@@ -7,3 +7,7 @@
 .jars
 
 data/
+
+dashboard/tennis-data-analytics-dashboard.Report
+dashboard/tennis-data-analytics-dashboard.SemanticModel
+dashboard/tennis-data-analytics-dashboard.pbip
